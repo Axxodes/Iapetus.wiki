@@ -1,1 +1,1 @@
-Welcome to the Iapetus wiki!
+Wiki for Iapetus
