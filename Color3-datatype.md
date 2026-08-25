@@ -16,3 +16,5 @@ _ChangeColor()_: used to change the RGB values and takes in the following inputs
 
 _changeHexColor()_: used to change the hex color and takes in the following inputs:
 - std::string hex
+
+_Note: Windows uses COLORREF to handle color so behind the scenes this gets converted._
