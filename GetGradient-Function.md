@@ -1,4 +1,5 @@
 Takes the following inputs:
+
 Color3 color1,
 Color3 color2,
 double gradPercentage
