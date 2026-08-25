@@ -4,6 +4,6 @@ Takes the following inputs:
 - Color3 color2,
 - double gradPercentage
 
-_color1_ and _color2_ are simply just types of Color3.
+_color1_ and _color2_ are just Color3 objects.
 
 gradPercentage is a number on a range from 0.0 to 1.0
